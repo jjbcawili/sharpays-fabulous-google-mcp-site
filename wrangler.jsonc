@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sharpays-fabulous-google-mcp-site",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-30",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "google-mcp.jjbcawili.dpdns.org",
+      "custom_domain": true
+    }
+  ]
+}

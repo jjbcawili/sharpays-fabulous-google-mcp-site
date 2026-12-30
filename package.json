@@ -1,0 +1,10 @@
+{
+  "name": "sharpays-fabulous-google-mcp-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public homepage, Privacy Policy, and Terms of Service for Sharpay's Fabulous Google MCP.",
+  "main": "src/worker.js",
+  "scripts": {
+    "deploy": "wrangler deploy"
+  }
+}
